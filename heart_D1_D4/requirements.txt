@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.5
+scipy
+xgboost
+lightgbm
+catboost
+shap
+jupyter

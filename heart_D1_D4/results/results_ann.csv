@@ -1,0 +1,9 @@
+Model,Dataset,Accuracy,Precision,Recall,F1,AUC,Time (s)
+MLP (ANN),D1,89.9,92.5,88.1,90.2,93.8,16.9
+MLP (ANN),D2,75.4,75.0,81.8,78.3,81.0,4.1
+MLP (ANN),D3,100.0,100.0,100.0,100.0,100.0,9.5
+MLP (ANN),D4,73.3,60.0,47.4,52.9,79.5,3.9
+Stacking + MLP meta-learner,D1,93.7,95.1,92.9,94.0,97.7,10.7
+Stacking + MLP meta-learner,D2,82.0,76.2,97.0,85.3,90.9,8.6
+Stacking + MLP meta-learner,D3,100.0,100.0,100.0,100.0,100.0,10.8
+Stacking + MLP meta-learner,D4,83.3,84.6,57.9,68.8,86.5,9.1

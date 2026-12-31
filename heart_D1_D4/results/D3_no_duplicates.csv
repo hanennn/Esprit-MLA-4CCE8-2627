@@ -1,0 +1,6 @@
+Model,With duplicates,Accuracy,Drop
+Decision Tree,98.5,80.3,-18.2
+Random Forest,100.0,77.0,-23.0
+AdaBoost,90.7,78.7,-12.0
+XGBoost,100.0,75.4,-24.6
+CatBoost,100.0,75.4,-24.6

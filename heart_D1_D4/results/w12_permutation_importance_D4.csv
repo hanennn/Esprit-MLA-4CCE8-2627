@@ -1,0 +1,13 @@
+,Random Forest,MLP
+time,0.396,0.345
+serum_creatinine,0.097,0.057
+age,0.086,0.203
+serum_sodium,0.055,0.026
+ejection_fraction,0.052,0.158
+creatinine_phosphokinase,0.016,0.002
+high_blood_pressure,0.007,-0.008
+diabetes,0.005,0.001
+platelets,0.003,-0.019
+anaemia,0.0,0.019
+sex,0.0,0.071
+smoking,0.0,-0.017
