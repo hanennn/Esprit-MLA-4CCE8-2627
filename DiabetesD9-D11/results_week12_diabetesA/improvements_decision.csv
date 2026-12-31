@@ -1,0 +1,13 @@
+candidate,vs,dataset,metric,gain_pts,p_value
+ANN v2 (seed-avg),ANN (seed-avg),D9,accuracy,0.2605890841184977,0.7299475522958521
+ANN v2 (seed-avg),ANN (seed-avg),D9,auc,0.34399021663172435,0.5216158489262388
+ANN v2 (seed-avg),ANN (seed-avg),D11,accuracy,-0.5221155655938281,0.540217011975471
+ANN v2 (seed-avg),ANN (seed-avg),D11,auc,0.5296523365962247,0.4175413029606821
+ANN v2 + indicators,ANN (seed-avg),D9,accuracy,-0.06493506493506329,0.9580466635890641
+ANN v2 + indicators,ANN (seed-avg),D9,auc,-0.46006289308176407,0.4492391345350509
+ANN v2 + indicators,ANN (seed-avg),D11,accuracy,-0.5221155655938281,0.540217011975471
+ANN v2 + indicators,ANN (seed-avg),D11,auc,0.5296523365962247,0.4175413029606821
+Config 3 v2 (passthrough),Config 3 - ANN meta,D9,accuracy,-1.1722264663441129,0.383279446979472
+Config 3 v2 (passthrough),Config 3 - ANN meta,D9,auc,-0.07955974842767888,0.9268289821918377
+Config 3 v2 (passthrough),Config 3 - ANN meta,D11,accuracy,2.6497270845096956,0.0631110064654099
+Config 3 v2 (passthrough),Config 3 - ANN meta,D11,auc,3.3166363084395876,0.003397556691722935

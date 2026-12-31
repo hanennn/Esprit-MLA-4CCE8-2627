@@ -1,0 +1,3 @@
+dataset,best_ann,ann_mean_acc,rank_among_all,best_non_ann,best_non_ann_acc,friedman_p,min_p_holm_ann_better
+D9,ANN (tuned),75.9137594431712,6/10,LightGBM,76.30209659621424,0.8602715428826376,1.0
+D11,ANN (seed-avg),72.63109354413703,1/10,SVM,72.41313758705064,2.402033392581026e-05,0.04012683362777395
