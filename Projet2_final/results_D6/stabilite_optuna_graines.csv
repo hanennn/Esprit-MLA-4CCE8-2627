@@ -1,0 +1,5 @@
+graine,cv_interne,acc_test,hyperparamètres
+42,71.48351648351648,71.9298245614035,"{'n_layers': 2, 'units_0': 19, 'units_1': 23, 'activation': 'tanh', 'alpha': 1.3489000235499735, 'gauss_norm': False}"
+1,71.27329192546584,71.05263157894737,"{'n_layers': 3, 'units_0': 18, 'units_1': 53, 'units_2': 80, 'activation': 'logistic', 'alpha': 0.5505899398718481, 'gauss_norm': True}"
+2,71.48829431438128,69.2982456140351,"{'n_layers': 2, 'units_0': 93, 'units_1': 42, 'activation': 'tanh', 'alpha': 0.9260788483775014, 'gauss_norm': False}"
+3,71.93024366937411,75.43859649122807,"{'n_layers': 2, 'units_0': 102, 'units_1': 64, 'activation': 'logistic', 'alpha': 0.20980204154759374, 'gauss_norm': False}"

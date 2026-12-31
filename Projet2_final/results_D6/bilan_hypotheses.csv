@@ -1,0 +1,17 @@
+section,hypothèse,preuve,verdict
+11,H1 : l'avantage du stacking disparaît avec un protocole propre,"stacking - meilleur autre : -4 pt publié, +0.2 pt reproduit (écart-type 0.5)",sans objet ici (le papier ne montre pas d'avantage)
+11,H2 : une ANN régularisée atteint les meilleurs ensembles,"AUC en CV répétée : ANN réglée 74.2, Extra Tree 73.7 (écart +0.5, écart-type 4.1)",confirmée (écart dans le bruit)
+11,H3 : les écarts au papier viennent d'un protocole non décrit,"écart moyen au papier 3.9 pt, écart-type de CV 2.2 pt",non testable directement (split et grilles non publiés)
+14,H1 : ANN et ensemble utilisent les mêmes variables,"Spearman : SHAP 0.58, permutation 0.66, LIME 0.64 (seuil 0,7)",non confirmée
+14,"H2 : les erreurs de l'ANN sont des cas frontière, communs avec l'ensemble","confiance 0.44 sur ses erreurs, 0.63 sur ses réussites ; 62 % des erreurs sont communes",confirmée
+14,"H3 : tb, db, alkphos, sgpt dominent les explications","dans le top-3 SHAP : ANN 1/3, ensemble 2/3",partielle
+14,H3 (suite) : l'ANN fait surtout des faux négatifs,"19 non-patients classés patients, 13 patients classés non-patients (classe positive du papier = NON-patient)",confirmée
+14.7,H-L1 : LIME et SHAP désignent les mêmes variables,Spearman ANN 0.92 ; Ensemble 0.95,confirmée
+14.7,H-L2 : LIME est stable,Jaccard ANN 0.95 ; Ensemble 0.93,confirmée
+14.7,H-L3 : LIME est fidèle au modèle,R² local ANN 0.23 ; Ensemble 0.23,non confirmée
+15,H-R1 : l'ANN est moins robuste que l'ensemble,bruit : perte ANN - ensemble +5.5 ± 5.5 pt ; manquant : perte ANN - ensemble +5.2 ± 4.8 pt,partielle (manquant)
+15,H-R2 : l'ANN coûte plus cher sans gain,"52.1 fois le temps de recherche de XGBoost, AUC test +4.5 pt",non confirmée
+15,H-R3 : aucun modèle n'est significativement meilleur que l'ANN,plus petit p après Holm = 1.00,confirmée
+16,H-RL1 : l'agent économise du calcul sans perte (D6),"10 % du coût de la grille, AUC externe +2.3 pt, IC 95 % [-1.8 ; +6.4]",confirmée
+16,H-RL2 : l'agent bat le hasard à budget égal (D6),"regret -0.36 pt, p = 0.40",non confirmée
+16,H-RL3 : l'adaptation bat un ordre fixe à budget égal (D6),"regret +0.39 pt, p = 0.41",non confirmée

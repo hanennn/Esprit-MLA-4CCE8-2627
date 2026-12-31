@@ -1,0 +1,15 @@
+# Python 3.11
+scikit-learn==1.8.0
+xgboost==3.2.0
+lightgbm==4.7.0
+catboost==1.2.10
+optuna
+shap
+lime
+seaborn
+scipy
+matplotlib
+pandas
+ucimlrepo
+kagglehub
+notebook

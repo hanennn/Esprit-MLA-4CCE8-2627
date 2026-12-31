@@ -1,0 +1,6 @@
+,AUC moyenne,écart ANN - modèle (pts),p corrigé (Nadeau-Bengio),p après Holm,conclusion
+XGBoost,71.28700481554478,0.6813719284078381,0.8460702056756599,1.0,pas de différence démontrée
+Random Forest,72.65544588842354,-0.6870691444709045,0.7815840991720377,1.0,pas de différence démontrée
+Extra Tree,73.74510760837828,-1.7767308644256439,0.5389020676327821,1.0,pas de différence démontrée
+Classical Stacking,71.2899532246585,0.678423519294116,0.8360030980304771,1.0,pas de différence démontrée
+Decision Tree,69.20409135962151,2.764285384331116,0.42366259944460194,1.0,pas de différence démontrée

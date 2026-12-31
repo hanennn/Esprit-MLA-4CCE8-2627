@@ -1,0 +1,74 @@
+{
+  "dataset": "D6",
+  "instances": 570,
+  "graine": 42,
+  "test_size": 0.2,
+  "plis_cv": 5,
+  "repetitions_cv": 2,
+  "doublons_supprimes": true,
+  "modeles_expliques": {
+    "ANN": "ANN comité",
+    "Ensemble": "XGBoost"
+  },
+  "shap": {
+    "fond": 30,
+    "individus": 60
+  },
+  "lime": {
+    "echantillons": 2000,
+    "graines": 5
+  },
+  "robustesse": {
+    "niveaux": {
+      "bruit": [
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "manquant": [
+        0.0,
+        0.1,
+        0.2,
+        0.4
+      ]
+    },
+    "repetitions": 20
+  },
+  "rl": {
+    "algorithmes": {
+      "Classical Bagging": 1.0,
+      "Random Forest": 1.5,
+      "Extra Tree": 1.5,
+      "Classical Boosting": 1.0,
+      "AdaBoost": 1.0,
+      "Cat Boost": 1.0,
+      "XGBoost": 0.5,
+      "Classical Stacking": 5.0,
+      "ANN": 1.5
+    },
+    "configurations": 49,
+    "plis_internes": 3,
+    "jeux_synthetiques": 24,
+    "prix_du_calcul": 0.1,
+    "budget_max": 25.0,
+    "iterations": 30,
+    "episodes_par_iteration": 200,
+    "agents": 5,
+    "tirages": 25
+  },
+  "versions": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.4",
+    "scikit-learn": "1.8.0",
+    "xgboost": "3.2.0",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "optuna": "5.1.0",
+    "shap": "0.51.0",
+    "lime": "0.2.0.1",
+    "scipy": "1.17.1"
+  },
+  "python": "3.11.9"
+}

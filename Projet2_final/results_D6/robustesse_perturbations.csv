@@ -1,0 +1,853 @@
+mode,niveau,rep,modele,auc
+bruit,0.0,0,ANN comité,73.47549569771792
+bruit,0.0,0,XGBoost,69.02356902356902
+bruit,0.0,0,Random Forest,71.15600448933782
+bruit,0.0,0,Extra Tree,78.0396558174336
+bruit,0.0,0,Classical Stacking,69.62214739992518
+bruit,0.0,0,Decision Tree,69.884025439581
+bruit,0.1,0,ANN comité,59.371492704826046
+bruit,0.1,0,XGBoost,65.46950991395435
+bruit,0.1,0,Random Forest,70.0710811821923
+bruit,0.1,0,Extra Tree,75.5331088664422
+bruit,0.1,0,Classical Stacking,70.85671530115975
+bruit,0.1,0,Decision Tree,72.59633370744483
+bruit,0.1,1,ANN comité,76.95473251028805
+bruit,0.1,1,XGBoost,71.97904975682754
+bruit,0.1,1,Random Forest,77.04826038159372
+bruit,0.1,1,Extra Tree,77.62813318368875
+bruit,0.1,1,Classical Stacking,74.78488589599701
+bruit,0.1,1,Decision Tree,67.39618406285072
+bruit,0.1,2,ANN comité,68.64945753834643
+bruit,0.1,2,XGBoost,69.80920314253648
+bruit,0.1,2,Random Forest,76.13168724279835
+bruit,0.1,2,Extra Tree,78.00224466891133
+bruit,0.1,2,Classical Stacking,73.55031799476244
+bruit,0.1,2,Decision Tree,67.02207257762814
+bruit,0.1,3,ANN comité,70.81930415263749
+bruit,0.1,3,XGBoost,70.22072577628133
+bruit,0.1,3,Random Forest,73.47549569771792
+bruit,0.1,3,Extra Tree,76.87991021324355
+bruit,0.1,3,Classical Stacking,72.61503928170595
+bruit,0.1,3,Decision Tree,74.11148522259634
+bruit,0.1,4,ANN comité,72.39057239057239
+bruit,0.1,4,XGBoost,68.12570145903479
+bruit,0.1,4,Random Forest,73.62514029180697
+bruit,0.1,4,Extra Tree,77.74036662925552
+bruit,0.1,4,Classical Stacking,74.07407407407408
+bruit,0.1,4,Decision Tree,70.44519266741489
+bruit,0.1,5,ANN comité,73.0265619154508
+bruit,0.1,5,XGBoost,75.57052001496444
+bruit,0.1,5,Random Forest,71.30564908342686
+bruit,0.1,5,Extra Tree,77.81518892630004
+bruit,0.1,5,Classical Stacking,73.73737373737373
+bruit,0.1,5,Decision Tree,69.75308641975309
+bruit,0.1,6,ANN comité,66.32996632996633
+bruit,0.1,6,XGBoost,69.80920314253648
+bruit,0.1,6,Random Forest,80.24691358024691
+bruit,0.1,6,Extra Tree,79.72315750093529
+bruit,0.1,6,Classical Stacking,74.82229704451927
+bruit,0.1,6,Decision Tree,73.10138421249532
+bruit,0.1,7,ANN comité,73.92442947998504
+bruit,0.1,7,XGBoost,74.3359521137299
+bruit,0.1,7,Random Forest,75.90722035166479
+bruit,0.1,7,Extra Tree,79.94762439206883
+bruit,0.1,7,Classical Stacking,76.13168724279835
+bruit,0.1,7,Decision Tree,69.30415263748597
+bruit,0.1,8,ANN comité,61.61616161616161
+bruit,0.1,8,XGBoost,69.69696969696969
+bruit,0.1,8,Random Forest,69.28544706322484
+bruit,0.1,8,Extra Tree,78.4885895997007
+bruit,0.1,8,Classical Stacking,70.40778151889263
+bruit,0.1,8,Decision Tree,70.03367003367003
+bruit,0.1,9,ANN comité,67.003367003367
+bruit,0.1,9,XGBoost,72.65245043022821
+bruit,0.1,9,Random Forest,72.9517396184063
+bruit,0.1,9,Extra Tree,78.71305649083426
+bruit,0.1,9,Classical Stacking,71.41788252899364
+bruit,0.1,9,Decision Tree,70.72577628133183
+bruit,0.1,10,ANN comité,64.94575383464273
+bruit,0.1,10,XGBoost,67.19042274597831
+bruit,0.1,10,Random Forest,67.34006734006735
+bruit,0.1,10,Extra Tree,78.00224466891133
+bruit,0.1,10,Classical Stacking,69.6969696969697
+bruit,0.1,10,Decision Tree,69.22933034044145
+bruit,0.1,11,ANN comité,62.88814066591845
+bruit,0.1,11,XGBoost,67.90123456790124
+bruit,0.1,11,Random Forest,75.49569771791994
+bruit,0.1,11,Extra Tree,78.37635615413394
+bruit,0.1,11,Classical Stacking,74.11148522259634
+bruit,0.1,11,Decision Tree,69.75308641975309
+bruit,0.1,12,ANN comité,70.74448185559297
+bruit,0.1,12,XGBoost,73.10138421249532
+bruit,0.1,12,Random Forest,72.9517396184063
+bruit,0.1,12,Extra Tree,77.74036662925552
+bruit,0.1,12,Classical Stacking,77.32884399551067
+bruit,0.1,12,Decision Tree,72.59633370744483
+bruit,0.1,13,ANN comité,56.49083426861205
+bruit,0.1,13,XGBoost,68.12570145903479
+bruit,0.1,13,Random Forest,71.90422745978302
+bruit,0.1,13,Extra Tree,76.69285447063226
+bruit,0.1,13,Classical Stacking,68.27534605312383
+bruit,0.1,13,Decision Tree,69.37897493453049
+bruit,0.1,14,ANN comité,72.05387205387204
+bruit,0.1,14,XGBoost,68.5746352413019
+bruit,0.1,14,Random Forest,76.39356528245416
+bruit,0.1,14,Extra Tree,78.33894500561168
+bruit,0.1,14,Classical Stacking,74.1488963711186
+bruit,0.1,14,Decision Tree,71.0811821922933
+bruit,0.1,15,ANN comité,66.51702207257763
+bruit,0.1,15,XGBoost,70.48260381593714
+bruit,0.1,15,Random Forest,67.5645342312009
+bruit,0.1,15,Extra Tree,76.87991021324355
+bruit,0.1,15,Classical Stacking,66.77890011223344
+bruit,0.1,15,Decision Tree,72.97044519266743
+bruit,0.1,16,ANN comité,65.0579872802095
+bruit,0.1,16,XGBoost,74.29854096520764
+bruit,0.1,16,Random Forest,77.96483352038908
+bruit,0.1,16,Extra Tree,77.21661054994388
+bruit,0.1,16,Classical Stacking,74.03666292555182
+bruit,0.1,16,Decision Tree,70.61354283576506
+bruit,0.1,17,ANN comité,71.6423494201272
+bruit,0.1,17,XGBoost,73.36326225215115
+bruit,0.1,17,Random Forest,73.32585110362888
+bruit,0.1,17,Extra Tree,78.90011223344557
+bruit,0.1,17,Classical Stacking,74.03666292555181
+bruit,0.1,17,Decision Tree,70.20202020202021
+bruit,0.1,18,ANN comité,67.11560044893379
+bruit,0.1,18,XGBoost,69.21062476618032
+bruit,0.1,18,Random Forest,75.83239805462027
+bruit,0.1,18,Extra Tree,76.65544332210999
+bruit,0.1,18,Classical Stacking,71.0811821922933
+bruit,0.1,18,Decision Tree,67.19042274597831
+bruit,0.1,19,ANN comité,72.98915076692855
+bruit,0.1,19,XGBoost,72.72727272727273
+bruit,0.1,19,Random Forest,76.28133183688739
+bruit,0.1,19,Extra Tree,77.96483352038908
+bruit,0.1,19,Classical Stacking,72.24092779648336
+bruit,0.1,19,Decision Tree,66.70407781518892
+bruit,0.25,0,ANN comité,61.50392817059485
+bruit,0.25,0,XGBoost,63.97306397306398
+bruit,0.25,0,Random Forest,69.13580246913581
+bruit,0.25,0,Extra Tree,72.50280583613917
+bruit,0.25,0,Classical Stacking,65.0579872802095
+bruit,0.25,0,Decision Tree,74.4668911335578
+bruit,0.25,1,ANN comité,73.0265619154508
+bruit,0.25,1,XGBoost,71.6423494201272
+bruit,0.25,1,Random Forest,73.17620650953984
+bruit,0.25,1,Extra Tree,72.72727272727273
+bruit,0.25,1,Classical Stacking,70.03367003367003
+bruit,0.25,1,Decision Tree,63.43060231949123
+bruit,0.25,2,ANN comité,61.87803965581744
+bruit,0.25,2,XGBoost,66.47961092405536
+bruit,0.25,2,Random Forest,68.91133557800224
+bruit,0.25,2,Extra Tree,74.44818555929666
+bruit,0.25,2,Classical Stacking,61.728395061728406
+bruit,0.25,2,Decision Tree,62.77590722035167
+bruit,0.25,3,ANN comité,62.36438458660681
+bruit,0.25,3,XGBoost,66.10549943883277
+bruit,0.25,3,Random Forest,71.19341563786008
+bruit,0.25,3,Extra Tree,76.58062102506547
+bruit,0.25,3,Classical Stacking,72.5776281331837
+bruit,0.25,3,Decision Tree,60.549943883277216
+bruit,0.25,4,ANN comité,67.003367003367
+bruit,0.25,4,XGBoost,63.37448559670782
+bruit,0.25,4,Random Forest,66.74148896371119
+bruit,0.25,4,Extra Tree,71.15600448933782
+bruit,0.25,4,Classical Stacking,68.38757949869061
+bruit,0.25,4,Decision Tree,65.20763187429854
+bruit,0.25,5,ANN comité,71.56752712308267
+bruit,0.25,5,XGBoost,70.48260381593715
+bruit,0.25,5,Random Forest,69.02356902356902
+bruit,0.25,5,Extra Tree,78.37635615413393
+bruit,0.25,5,Classical Stacking,75.04676393565283
+bruit,0.25,5,Decision Tree,64.73999251777029
+bruit,0.25,6,ANN comité,67.5645342312009
+bruit,0.25,6,XGBoost,74.44818555929666
+bruit,0.25,6,Random Forest,77.77777777777779
+bruit,0.25,6,Extra Tree,78.07706696595585
+bruit,0.25,6,Classical Stacking,73.06397306397307
+bruit,0.25,6,Decision Tree,67.17171717171718
+bruit,0.25,7,ANN comité,72.764683875795
+bruit,0.25,7,XGBoost,73.47549569771792
+bruit,0.25,7,Random Forest,72.46539468761691
+bruit,0.25,7,Extra Tree,81.18219229330342
+bruit,0.25,7,Classical Stacking,74.5230078563412
+bruit,0.25,7,Decision Tree,64.14141414141415
+bruit,0.25,8,ANN comité,65.31986531986533
+bruit,0.25,8,XGBoost,69.62214739992517
+bruit,0.25,8,Random Forest,69.86531986531988
+bruit,0.25,8,Extra Tree,75.3460531238309
+bruit,0.25,8,Classical Stacking,67.22783389450056
+bruit,0.25,8,Decision Tree,70.25813692480358
+bruit,0.25,9,ANN comité,64.68387579498692
+bruit,0.25,9,XGBoost,70.93153759820427
+bruit,0.25,9,Random Forest,72.91432846988403
+bruit,0.25,9,Extra Tree,79.12457912457913
+bruit,0.25,9,Classical Stacking,68.16311260755705
+bruit,0.25,9,Decision Tree,74.87841376730266
+bruit,0.25,10,ANN comité,63.33707444818556
+bruit,0.25,10,XGBoost,73.62514029180696
+bruit,0.25,10,Random Forest,73.58772914328469
+bruit,0.25,10,Extra Tree,78.56341189674522
+bruit,0.25,10,Classical Stacking,70.5200149644594
+bruit,0.25,10,Decision Tree,75.60793116348673
+bruit,0.25,11,ANN comité,54.807332585110366
+bruit,0.25,11,XGBoost,64.45940890385336
+bruit,0.25,11,Random Forest,69.84661429105874
+bruit,0.25,11,Extra Tree,76.91732136176581
+bruit,0.25,11,Classical Stacking,67.78900112233445
+bruit,0.25,11,Decision Tree,53.42312008978676
+bruit,0.25,12,ANN comité,68.12570145903479
+bruit,0.25,12,XGBoost,70.78189300411523
+bruit,0.25,12,Random Forest,73.56902356902357
+bruit,0.25,12,Extra Tree,75.04676393565283
+bruit,0.25,12,Classical Stacking,79.27422371866817
+bruit,0.25,12,Decision Tree,61.52263374485597
+bruit,0.25,13,ANN comité,50.31799476243921
+bruit,0.25,13,XGBoost,65.993265993266
+bruit,0.25,13,Random Forest,63.03778526000748
+bruit,0.25,13,Extra Tree,74.03666292555182
+bruit,0.25,13,Classical Stacking,63.4867190422746
+bruit,0.25,13,Decision Tree,62.36438458660681
+bruit,0.25,14,ANN comité,70.66965955854845
+bruit,0.25,14,XGBoost,68.16311260755705
+bruit,0.25,14,Random Forest,71.94163860830528
+bruit,0.25,14,Extra Tree,76.13168724279835
+bruit,0.25,14,Classical Stacking,68.98615787504676
+bruit,0.25,14,Decision Tree,62.55144032921811
+bruit,0.25,15,ANN comité,57.463524130190805
+bruit,0.25,15,XGBoost,67.22783389450056
+bruit,0.25,15,Random Forest,63.71118593340815
+bruit,0.25,15,Extra Tree,72.9517396184063
+bruit,0.25,15,Classical Stacking,60.60606060606061
+bruit,0.25,15,Decision Tree,68.6307519640853
+bruit,0.25,16,ANN comité,64.57164234942013
+bruit,0.25,16,XGBoost,74.2237186681631
+bruit,0.25,16,Random Forest,76.20650953984288
+bruit,0.25,16,Extra Tree,75.5331088664422
+bruit,0.25,16,Classical Stacking,67.90123456790124
+bruit,0.25,16,Decision Tree,71.54882154882155
+bruit,0.25,17,ANN comité,68.08829031051253
+bruit,0.25,17,XGBoost,73.32585110362888
+bruit,0.25,17,Random Forest,73.17620650953984
+bruit,0.25,17,Extra Tree,78.78787878787878
+bruit,0.25,17,Classical Stacking,74.71006359895249
+bruit,0.25,17,Decision Tree,64.08529741863076
+bruit,0.25,18,ANN comité,68.3127572016461
+bruit,0.25,18,XGBoost,65.13280957725402
+bruit,0.25,18,Random Forest,72.57762813318368
+bruit,0.25,18,Extra Tree,73.4006734006734
+bruit,0.25,18,Classical Stacking,65.91844369622147
+bruit,0.25,18,Decision Tree,57.0894126449682
+bruit,0.25,19,ANN comité,68.38757949869061
+bruit,0.25,19,XGBoost,71.19341563786008
+bruit,0.25,19,Random Forest,71.0811821922933
+bruit,0.25,19,Extra Tree,74.82229704451927
+bruit,0.25,19,Classical Stacking,70.48260381593715
+bruit,0.25,19,Decision Tree,63.59895248784137
+bruit,0.5,0,ANN comité,56.26636737747849
+bruit,0.5,0,XGBoost,55.106621773288445
+bruit,0.5,0,Random Forest,60.21324354657688
+bruit,0.5,0,Extra Tree,68.87392442948
+bruit,0.5,0,Classical Stacking,58.09951365506921
+bruit,0.5,0,Decision Tree,64.38458660680884
+bruit,0.5,1,ANN comité,67.82641227085672
+bruit,0.5,1,XGBoost,67.37747848858959
+bruit,0.5,1,Random Forest,65.97456041900487
+bruit,0.5,1,Extra Tree,67.60194537972315
+bruit,0.5,1,Classical Stacking,66.96595585484474
+bruit,0.5,1,Decision Tree,59.988776655443324
+bruit,0.5,2,ANN comité,59.40890385334829
+bruit,0.5,2,XGBoost,60.306771417882544
+bruit,0.5,2,Random Forest,67.43359521137299
+bruit,0.5,2,Extra Tree,71.04377104377105
+bruit,0.5,2,Classical Stacking,62.02768424990648
+bruit,0.5,2,Decision Tree,58.73550317994762
+bruit,0.5,3,ANN comité,60.23194912083801
+bruit,0.5,3,XGBoost,62.58885147774037
+bruit,0.5,3,Random Forest,62.47661803217359
+bruit,0.5,3,Extra Tree,70.96894874672653
+bruit,0.5,3,Classical Stacking,64.75869809203144
+bruit,0.5,3,Decision Tree,55.94837261503929
+bruit,0.5,4,ANN comité,65.20763187429854
+bruit,0.5,4,XGBoost,58.997381219603426
+bruit,0.5,4,Random Forest,58.230452674897116
+bruit,0.5,4,Extra Tree,67.67676767676767
+bruit,0.5,4,Classical Stacking,61.09240553684998
+bruit,0.5,4,Decision Tree,57.426112981668545
+bruit,0.5,5,ANN comité,69.3228582117471
+bruit,0.5,5,XGBoost,64.72128694350917
+bruit,0.5,5,Random Forest,70.12719790497569
+bruit,0.5,5,Extra Tree,77.2914328469884
+bruit,0.5,5,Classical Stacking,74.18630751964086
+bruit,0.5,5,Decision Tree,60.71829405162739
+bruit,0.5,6,ANN comité,65.84362139917695
+bruit,0.5,6,XGBoost,72.61503928170595
+bruit,0.5,6,Random Forest,78.67564534231201
+bruit,0.5,6,Extra Tree,76.8424990647213
+bruit,0.5,6,Classical Stacking,77.81518892630004
+bruit,0.5,6,Decision Tree,66.31126075570519
+bruit,0.5,7,ANN comité,68.91133557800224
+bruit,0.5,7,XGBoost,67.90123456790124
+bruit,0.5,7,Random Forest,65.22633744855966
+bruit,0.5,7,Extra Tree,75.90722035166479
+bruit,0.5,7,Classical Stacking,71.53011597456042
+bruit,0.5,7,Decision Tree,52.600074822297046
+bruit,0.5,8,ANN comité,67.63935652824541
+bruit,0.5,8,XGBoost,69.24803591470258
+bruit,0.5,8,Random Forest,68.08829031051253
+bruit,0.5,8,Extra Tree,72.80209502431725
+bruit,0.5,8,Classical Stacking,69.3228582117471
+bruit,0.5,8,Decision Tree,61.52263374485596
+bruit,0.5,9,ANN comité,68.64945753834643
+bruit,0.5,9,XGBoost,74.59783015338571
+bruit,0.5,9,Random Forest,73.2136176580621
+bruit,0.5,9,Extra Tree,76.87991021324353
+bruit,0.5,9,Classical Stacking,69.47250280583614
+bruit,0.5,9,Decision Tree,68.59334081556304
+bruit,0.5,10,ANN comité,63.56154133931911
+bruit,0.5,10,XGBoost,76.95473251028805
+bruit,0.5,10,Random Forest,73.32585110362888
+bruit,0.5,10,Extra Tree,78.82528993640105
+bruit,0.5,10,Classical Stacking,71.23082678638235
+bruit,0.5,10,Decision Tree,73.64384586606809
+bruit,0.5,11,ANN comité,49.981294425738874
+bruit,0.5,11,XGBoost,57.6505798728021
+bruit,0.5,11,Random Forest,62.046389824167605
+bruit,0.5,11,Extra Tree,70.96894874672653
+bruit,0.5,11,Classical Stacking,62.73849607182941
+bruit,0.5,11,Decision Tree,51.53385708941265
+bruit,0.5,12,ANN comité,61.95286195286195
+bruit,0.5,12,XGBoost,60.45641601197157
+bruit,0.5,12,Random Forest,66.03067714178825
+bruit,0.5,12,Extra Tree,69.73438084549196
+bruit,0.5,12,Classical Stacking,69.92143658810326
+bruit,0.5,12,Decision Tree,62.139917695473244
+bruit,0.5,13,ANN comité,48.11073699962589
+bruit,0.5,13,XGBoost,57.57575757575758
+bruit,0.5,13,Random Forest,58.32398054620277
+bruit,0.5,13,Extra Tree,69.65955854844744
+bruit,0.5,13,Classical Stacking,56.93976805087917
+bruit,0.5,13,Decision Tree,55.7052001496446
+bruit,0.5,14,ANN comité,67.63935652824541
+bruit,0.5,14,XGBoost,64.2349420127198
+bruit,0.5,14,Random Forest,70.16460905349794
+bruit,0.5,14,Extra Tree,75.27123082678638
+bruit,0.5,14,Classical Stacking,66.89113355780023
+bruit,0.5,14,Decision Tree,58.0246913580247
+bruit,0.5,15,ANN comité,54.35839880284325
+bruit,0.5,15,XGBoost,59.89524878413768
+bruit,0.5,15,Random Forest,56.65918443696222
+bruit,0.5,15,Extra Tree,70.48260381593715
+bruit,0.5,15,Classical Stacking,54.54545454545454
+bruit,0.5,15,Decision Tree,62.15862326973438
+bruit,0.5,16,ANN comité,65.46950991395437
+bruit,0.5,16,XGBoost,68.87392442948
+bruit,0.5,16,Random Forest,72.91432846988403
+bruit,0.5,16,Extra Tree,76.61803217358772
+bruit,0.5,16,Classical Stacking,69.43509165731389
+bruit,0.5,16,Decision Tree,65.76879910213243
+bruit,0.5,17,ANN comité,61.27946127946128
+bruit,0.5,17,XGBoost,64.94575383464273
+bruit,0.5,17,Random Forest,66.59184436962214
+bruit,0.5,17,Extra Tree,75.04676393565283
+bruit,0.5,17,Classical Stacking,69.39768050879162
+bruit,0.5,17,Decision Tree,57.57575757575757
+bruit,0.5,18,ANN comité,70.0710811821923
+bruit,0.5,18,XGBoost,62.102506546951
+bruit,0.5,18,Random Forest,70.40778151889263
+bruit,0.5,18,Extra Tree,69.77179199401422
+bruit,0.5,18,Classical Stacking,64.72128694350917
+bruit,0.5,18,Decision Tree,47.97979797979798
+bruit,0.5,19,ANN comité,66.55443322109988
+bruit,0.5,19,XGBoost,62.96296296296296
+bruit,0.5,19,Random Forest,64.47811447811448
+bruit,0.5,19,Extra Tree,71.41788252899363
+bruit,0.5,19,Classical Stacking,67.003367003367
+bruit,0.5,19,Decision Tree,54.133931911709695
+bruit,1.0,0,ANN comité,58.28656939768051
+bruit,1.0,0,XGBoost,52.637485970819306
+bruit,1.0,0,Random Forest,55.162738496071825
+bruit,1.0,0,Extra Tree,62.73849607182941
+bruit,1.0,0,Classical Stacking,54.283576505798735
+bruit,1.0,0,Decision Tree,56.90235690235691
+bruit,1.0,1,ANN comité,63.93565282454171
+bruit,1.0,1,XGBoost,65.24504302282081
+bruit,1.0,1,Random Forest,57.01459034792368
+bruit,1.0,1,Extra Tree,60.26936026936027
+bruit,1.0,1,Classical Stacking,63.00037411148522
+bruit,1.0,1,Decision Tree,56.62177328843996
+bruit,1.0,2,ANN comité,54.807332585110366
+bruit,1.0,2,XGBoost,60.41900486344931
+bruit,1.0,2,Random Forest,60.83052749719416
+bruit,1.0,2,Extra Tree,68.83651328095772
+bruit,1.0,2,Classical Stacking,59.0347923681257
+bruit,1.0,2,Decision Tree,60.36288814066593
+bruit,1.0,3,ANN comité,54.582865693976814
+bruit,1.0,3,XGBoost,51.32809577254023
+bruit,1.0,3,Random Forest,53.684998129442576
+bruit,1.0,3,Extra Tree,62.81331836887393
+bruit,1.0,3,Classical Stacking,55.36849981294426
+bruit,1.0,3,Decision Tree,53.34829779274224
+bruit,1.0,4,ANN comité,60.94276094276094
+bruit,1.0,4,XGBoost,54.7699214365881
+bruit,1.0,4,Random Forest,55.162738496071825
+bruit,1.0,4,Extra Tree,58.92255892255892
+bruit,1.0,4,Classical Stacking,52.936775158997385
+bruit,1.0,4,Decision Tree,55.27497194163862
+bruit,1.0,5,ANN comité,65.20763187429854
+bruit,1.0,5,XGBoost,55.78002244668912
+bruit,1.0,5,Random Forest,65.22633744855966
+bruit,1.0,5,Extra Tree,70.44519266741489
+bruit,1.0,5,Classical Stacking,71.23082678638234
+bruit,1.0,5,Decision Tree,59.764309764309765
+bruit,1.0,6,ANN comité,65.8062102506547
+bruit,1.0,6,XGBoost,69.84661429105874
+bruit,1.0,6,Random Forest,69.06098017209129
+bruit,1.0,6,Extra Tree,72.8395061728395
+bruit,1.0,6,Classical Stacking,70.40778151889263
+bruit,1.0,6,Decision Tree,62.90684624017957
+bruit,1.0,7,ANN comité,59.70819304152638
+bruit,1.0,7,XGBoost,61.61616161616161
+bruit,1.0,7,Random Forest,60.00748222970444
+bruit,1.0,7,Extra Tree,71.53011597456042
+bruit,1.0,7,Classical Stacking,65.8062102506547
+bruit,1.0,7,Decision Tree,53.067714178825284
+bruit,1.0,8,ANN comité,63.41189674523009
+bruit,1.0,8,XGBoost,66.29255518144407
+bruit,1.0,8,Random Forest,64.62775907220352
+bruit,1.0,8,Extra Tree,66.85372240927798
+bruit,1.0,8,Classical Stacking,65.993265993266
+bruit,1.0,8,Decision Tree,59.053497942386834
+bruit,1.0,9,ANN comité,64.45940890385334
+bruit,1.0,9,XGBoost,65.46950991395435
+bruit,1.0,9,Random Forest,69.24803591470258
+bruit,1.0,9,Extra Tree,74.74747474747475
+bruit,1.0,9,Classical Stacking,68.08829031051253
+bruit,1.0,9,Decision Tree,60.998877665544335
+bruit,1.0,10,ANN comité,60.9801720912832
+bruit,1.0,10,XGBoost,68.46240179573513
+bruit,1.0,10,Random Forest,69.36026936026936
+bruit,1.0,10,Extra Tree,73.92442947998504
+bruit,1.0,10,Classical Stacking,64.19753086419753
+bruit,1.0,10,Decision Tree,69.77179199401422
+bruit,1.0,11,ANN comité,47.02581369248036
+bruit,1.0,11,XGBoost,55.55555555555556
+bruit,1.0,11,Random Forest,57.781518892630004
+bruit,1.0,11,Extra Tree,63.37448559670782
+bruit,1.0,11,Classical Stacking,64.79610924055368
+bruit,1.0,11,Decision Tree,54.508043396932294
+bruit,1.0,12,ANN comité,58.922558922558935
+bruit,1.0,12,XGBoost,55.78002244668912
+bruit,1.0,12,Random Forest,62.51402918069585
+bruit,1.0,12,Extra Tree,64.49682005237561
+bruit,1.0,12,Classical Stacking,64.42199775533109
+bruit,1.0,12,Decision Tree,64.62775907220352
+bruit,1.0,13,ANN comité,46.464646464646464
+bruit,1.0,13,XGBoost,56.04190048634494
+bruit,1.0,13,Random Forest,54.133931911709695
+bruit,1.0,13,Extra Tree,60.34418256640479
+bruit,1.0,13,Classical Stacking,61.24205013093902
+bruit,1.0,13,Decision Tree,52.674897119341566
+bruit,1.0,14,ANN comité,67.82641227085672
+bruit,1.0,14,XGBoost,68.3127572016461
+bruit,1.0,14,Random Forest,67.71417882528993
+bruit,1.0,14,Extra Tree,73.43808454919566
+bruit,1.0,14,Classical Stacking,70.96894874672653
+bruit,1.0,14,Decision Tree,62.3643845866068
+bruit,1.0,15,ANN comité,51.10362888140666
+bruit,1.0,15,XGBoost,56.93976805087917
+bruit,1.0,15,Random Forest,57.594463150018704
+bruit,1.0,15,Extra Tree,66.5544332210999
+bruit,1.0,15,Classical Stacking,51.178451178451176
+bruit,1.0,15,Decision Tree,60.30677141788252
+bruit,1.0,16,ANN comité,59.70819304152637
+bruit,1.0,16,XGBoost,64.68387579498692
+bruit,1.0,16,Random Forest,65.37598204264872
+bruit,1.0,16,Extra Tree,67.52712308267864
+bruit,1.0,16,Classical Stacking,64.4968200523756
+bruit,1.0,16,Decision Tree,62.12121212121213
+bruit,1.0,17,ANN comité,59.10961466517023
+bruit,1.0,17,XGBoost,63.15001870557426
+bruit,1.0,17,Random Forest,58.43621399176955
+bruit,1.0,17,Extra Tree,68.42499064721287
+bruit,1.0,17,Classical Stacking,64.08529741863074
+bruit,1.0,17,Decision Tree,57.444818555929665
+bruit,1.0,18,ANN comité,66.21773288439955
+bruit,1.0,18,XGBoost,58.88514777403666
+bruit,1.0,18,Random Forest,65.97456041900487
+bruit,1.0,18,Extra Tree,63.03778526000748
+bruit,1.0,18,Classical Stacking,55.59296670407782
+bruit,1.0,18,Decision Tree,48.372615039281705
+bruit,1.0,19,ANN comité,58.47362514029181
+bruit,1.0,19,XGBoost,55.892255892255896
+bruit,1.0,19,Random Forest,62.57014590347922
+bruit,1.0,19,Extra Tree,63.78600823045267
+bruit,1.0,19,Classical Stacking,63.63636363636365
+bruit,1.0,19,Decision Tree,57.388701833146285
+manquant,0.0,0,ANN comité,73.47549569771792
+manquant,0.0,0,XGBoost,69.02356902356902
+manquant,0.0,0,Random Forest,71.15600448933782
+manquant,0.0,0,Extra Tree,78.0396558174336
+manquant,0.0,0,Classical Stacking,69.62214739992518
+manquant,0.0,0,Decision Tree,69.884025439581
+manquant,0.1,0,ANN comité,70.44519266741489
+manquant,0.1,0,XGBoost,70.14590347923681
+manquant,0.1,0,Random Forest,71.19341563786008
+manquant,0.1,0,Extra Tree,74.9719416386083
+manquant,0.1,0,Classical Stacking,71.15600448933783
+manquant,0.1,0,Decision Tree,69.06098017209128
+manquant,0.1,1,ANN comité,75.00935278713057
+manquant,0.1,1,XGBoost,69.58473625140292
+manquant,0.1,1,Random Forest,71.4552936775159
+manquant,0.1,1,Extra Tree,77.70295548073327
+manquant,0.1,1,Classical Stacking,70.55742611298167
+manquant,0.1,1,Decision Tree,69.99625888514778
+manquant,0.1,2,ANN comité,69.99625888514778
+manquant,0.1,2,XGBoost,65.09539842873176
+manquant,0.1,2,Random Forest,69.1358024691358
+manquant,0.1,2,Extra Tree,75.38346427235317
+manquant,0.1,2,Classical Stacking,69.92143658810326
+manquant,0.1,2,Decision Tree,64.92704826038161
+manquant,0.1,3,ANN comité,74.29854096520764
+manquant,0.1,3,XGBoost,69.28544706322484
+manquant,0.1,3,Random Forest,70.66965955854846
+manquant,0.1,3,Extra Tree,77.06696595585485
+manquant,0.1,3,Classical Stacking,69.43509165731388
+manquant,0.1,3,Decision Tree,68.9487467265245
+manquant,0.1,4,ANN comité,71.34306023194912
+manquant,0.1,4,XGBoost,69.6969696969697
+manquant,0.1,4,Random Forest,71.34306023194911
+manquant,0.1,4,Extra Tree,76.54320987654322
+manquant,0.1,4,Classical Stacking,70.40778151889263
+manquant,0.1,4,Decision Tree,68.48110736999627
+manquant,0.1,5,ANN comité,72.09128320239431
+manquant,0.1,5,XGBoost,68.01346801346801
+manquant,0.1,5,Random Forest,74.67265245043023
+manquant,0.1,5,Extra Tree,76.61803217358772
+manquant,0.1,5,Classical Stacking,73.84960718294052
+manquant,0.1,5,Decision Tree,67.35877291432847
+manquant,0.1,6,ANN comité,74.03666292555182
+manquant,0.1,6,XGBoost,69.99625888514778
+manquant,0.1,6,Random Forest,72.65245043022821
+manquant,0.1,6,Extra Tree,80.39655817433595
+manquant,0.1,6,Classical Stacking,70.29554807332585
+manquant,0.1,6,Decision Tree,70.01496445940892
+manquant,0.1,7,ANN comité,70.22072577628134
+manquant,0.1,7,XGBoost,69.28544706322485
+manquant,0.1,7,Random Forest,70.96894874672653
+manquant,0.1,7,Extra Tree,78.11447811447812
+manquant,0.1,7,Classical Stacking,67.78900112233445
+manquant,0.1,7,Decision Tree,68.9487467265245
+manquant,0.1,8,ANN comité,71.75458286569398
+manquant,0.1,8,XGBoost,68.94874672652452
+manquant,0.1,8,Random Forest,73.32585110362888
+manquant,0.1,8,Extra Tree,79.61092405536851
+manquant,0.1,8,Classical Stacking,71.79199401421623
+manquant,0.1,8,Decision Tree,68.48110736999627
+manquant,0.1,9,ANN comité,68.87392442948
+manquant,0.1,9,XGBoost,71.41788252899363
+manquant,0.1,9,Random Forest,75.98204264870931
+manquant,0.1,9,Extra Tree,76.87991021324355
+manquant,0.1,9,Classical Stacking,72.54021698466143
+manquant,0.1,9,Decision Tree,68.91133557800224
+manquant,0.1,10,ANN comité,72.65245043022821
+manquant,0.1,10,XGBoost,67.90123456790123
+manquant,0.1,10,Random Forest,74.41077441077441
+manquant,0.1,10,Extra Tree,78.71305649083426
+manquant,0.1,10,Classical Stacking,71.97904975682754
+manquant,0.1,10,Decision Tree,68.35016835016833
+manquant,0.1,11,ANN comité,75.38346427235317
+manquant,0.1,11,XGBoost,69.24803591470258
+manquant,0.1,11,Random Forest,74.18630751964085
+manquant,0.1,11,Extra Tree,78.45117845117846
+manquant,0.1,11,Classical Stacking,74.8971193415638
+manquant,0.1,11,Decision Tree,68.91133557800224
+manquant,0.1,12,ANN comité,70.18331462775907
+manquant,0.1,12,XGBoost,68.16311260755705
+manquant,0.1,12,Random Forest,70.70707070707071
+manquant,0.1,12,Extra Tree,77.25402169846615
+manquant,0.1,12,Classical Stacking,69.99625888514778
+manquant,0.1,12,Decision Tree,68.78039655817435
+manquant,0.1,13,ANN comité,71.56752712308268
+manquant,0.1,13,XGBoost,70.6322484100262
+manquant,0.1,13,Random Forest,72.16610549943883
+manquant,0.1,13,Extra Tree,78.4885895997007
+manquant,0.1,13,Classical Stacking,69.3228582117471
+manquant,0.1,13,Decision Tree,67.82641227085671
+manquant,0.1,14,ANN comité,74.11148522259634
+manquant,0.1,14,XGBoost,68.53722409277965
+manquant,0.1,14,Random Forest,70.18331462775907
+manquant,0.1,14,Extra Tree,77.81518892630004
+manquant,0.1,14,Classical Stacking,71.56752712308267
+manquant,0.1,14,Decision Tree,70.01496445940892
+manquant,0.1,15,ANN comité,69.50991395435841
+manquant,0.1,15,XGBoost,66.32996632996633
+manquant,0.1,15,Random Forest,71.79199401421623
+manquant,0.1,15,Extra Tree,78.00224466891133
+manquant,0.1,15,Classical Stacking,66.10549943883277
+manquant,0.1,15,Decision Tree,68.81780770669658
+manquant,0.1,16,ANN comité,75.49569771791994
+manquant,0.1,16,XGBoost,68.91133557800224
+manquant,0.1,16,Random Forest,69.77179199401422
+manquant,0.1,16,Extra Tree,76.80508791619903
+manquant,0.1,16,Classical Stacking,68.87392442947998
+manquant,0.1,16,Decision Tree,69.50991395435841
+manquant,0.1,17,ANN comité,71.41788252899364
+manquant,0.1,17,XGBoost,68.5746352413019
+manquant,0.1,17,Random Forest,72.50280583613917
+manquant,0.1,17,Extra Tree,77.14178825289937
+manquant,0.1,17,Classical Stacking,71.34306023194912
+manquant,0.1,17,Decision Tree,72.22222222222223
+manquant,0.1,18,ANN comité,72.5776281331837
+manquant,0.1,18,XGBoost,72.12869435091658
+manquant,0.1,18,Random Forest,73.43808454919566
+manquant,0.1,18,Extra Tree,78.56341189674522
+manquant,0.1,18,Classical Stacking,70.18331462775907
+manquant,0.1,18,Decision Tree,69.97755331088665
+manquant,0.1,19,ANN comité,77.59072203516648
+manquant,0.1,19,XGBoost,69.09839132061354
+manquant,0.1,19,Random Forest,73.92442947998504
+manquant,0.1,19,Extra Tree,77.55331088664421
+manquant,0.1,19,Classical Stacking,71.45529367751591
+manquant,0.1,19,Decision Tree,67.91994014216236
+manquant,0.2,0,ANN comité,69.09839132061354
+manquant,0.2,0,XGBoost,68.53722409277965
+manquant,0.2,0,Random Forest,72.54021698466143
+manquant,0.2,0,Extra Tree,73.58772914328469
+manquant,0.2,0,Classical Stacking,70.70707070707071
+manquant,0.2,0,Decision Tree,65.63786008230453
+manquant,0.2,1,ANN comité,74.71006359895249
+manquant,0.2,1,XGBoost,69.3228582117471
+manquant,0.2,1,Random Forest,70.70707070707071
+manquant,0.2,1,Extra Tree,77.36625514403292
+manquant,0.2,1,Classical Stacking,69.02356902356902
+manquant,0.2,1,Decision Tree,68.16311260755705
+manquant,0.2,2,ANN comité,70.48260381593715
+manquant,0.2,2,XGBoost,64.83352038907594
+manquant,0.2,2,Random Forest,70.70707070707071
+manquant,0.2,2,Extra Tree,73.73737373737374
+manquant,0.2,2,Classical Stacking,68.68686868686868
+manquant,0.2,2,Decision Tree,63.01907968574635
+manquant,0.2,3,ANN comité,66.21773288439955
+manquant,0.2,3,XGBoost,66.40478862701084
+manquant,0.2,3,Random Forest,69.884025439581
+manquant,0.2,3,Extra Tree,74.18630751964086
+manquant,0.2,3,Classical Stacking,68.3127572016461
+manquant,0.2,3,Decision Tree,66.4983164983165
+manquant,0.2,4,ANN comité,69.28544706322485
+manquant,0.2,4,XGBoost,69.58473625140292
+manquant,0.2,4,Random Forest,71.30564908342686
+manquant,0.2,4,Extra Tree,76.73026561915451
+manquant,0.2,4,Classical Stacking,70.93153759820426
+manquant,0.2,4,Decision Tree,65.15151515151516
+manquant,0.2,5,ANN comité,69.99625888514778
+manquant,0.2,5,XGBoost,65.24504302282081
+manquant,0.2,5,Random Forest,74.33595211372989
+manquant,0.2,5,Extra Tree,77.44107744107744
+manquant,0.2,5,Classical Stacking,73.32585110362888
+manquant,0.2,5,Decision Tree,64.96445940890385
+manquant,0.2,6,ANN comité,73.81219603441826
+manquant,0.2,6,XGBoost,70.14590347923682
+manquant,0.2,6,Random Forest,74.18630751964085
+manquant,0.2,6,Extra Tree,78.4137673026562
+manquant,0.2,6,Classical Stacking,66.59184436962215
+manquant,0.2,6,Decision Tree,69.58473625140292
+manquant,0.2,7,ANN comité,69.06098017209128
+manquant,0.2,7,XGBoost,70.37037037037037
+manquant,0.2,7,Random Forest,73.36326225215115
+manquant,0.2,7,Extra Tree,78.90011223344557
+manquant,0.2,7,Classical Stacking,69.36026936026936
+manquant,0.2,7,Decision Tree,67.34006734006735
+manquant,0.2,8,ANN comité,66.66666666666667
+manquant,0.2,8,XGBoost,70.59483726150394
+manquant,0.2,8,Random Forest,73.81219603441826
+manquant,0.2,8,Extra Tree,79.7979797979798
+manquant,0.2,8,Classical Stacking,72.72727272727273
+manquant,0.2,8,Decision Tree,67.60194537972316
+manquant,0.2,9,ANN comité,66.47961092405536
+manquant,0.2,9,XGBoost,69.28544706322485
+manquant,0.2,9,Random Forest,72.80209502431724
+manquant,0.2,9,Extra Tree,74.74747474747475
+manquant,0.2,9,Classical Stacking,67.30265619154508
+manquant,0.2,9,Decision Tree,65.30115974560418
+manquant,0.2,10,ANN comité,62.25215114104004
+manquant,0.2,10,XGBoost,66.21773288439955
+manquant,0.2,10,Random Forest,72.72727272727273
+manquant,0.2,10,Extra Tree,76.8424990647213
+manquant,0.2,10,Classical Stacking,69.21062476618033
+manquant,0.2,10,Decision Tree,66.1242050130939
+manquant,0.2,11,ANN comité,76.65544332210999
+manquant,0.2,11,XGBoost,68.23793490460157
+manquant,0.2,11,Random Forest,75.45828656939769
+manquant,0.2,11,Extra Tree,78.33894500561168
+manquant,0.2,11,Classical Stacking,75.83239805462027
+manquant,0.2,11,Decision Tree,68.35016835016836
+manquant,0.2,12,ANN comité,70.93153759820426
+manquant,0.2,12,XGBoost,67.45230078563412
+manquant,0.2,12,Random Forest,69.92143658810328
+manquant,0.2,12,Extra Tree,74.85970819304153
+manquant,0.2,12,Classical Stacking,69.58473625140293
+manquant,0.2,12,Decision Tree,64.47811447811449
+manquant,0.2,13,ANN comité,69.80920314253648
+manquant,0.2,13,XGBoost,72.39057239057239
+manquant,0.2,13,Random Forest,76.46838757949868
+manquant,0.2,13,Extra Tree,77.32884399551067
+manquant,0.2,13,Classical Stacking,70.85671530115974
+manquant,0.2,13,Decision Tree,67.02207257762814
+manquant,0.2,14,ANN comité,68.42499064721287
+manquant,0.2,14,XGBoost,68.3127572016461
+manquant,0.2,14,Random Forest,68.87392442947998
+manquant,0.2,14,Extra Tree,77.85260007482229
+manquant,0.2,14,Classical Stacking,68.27534605312383
+manquant,0.2,14,Decision Tree,67.02207257762814
+manquant,0.2,15,ANN comité,66.2551440329218
+manquant,0.2,15,XGBoost,67.78900112233445
+manquant,0.2,15,Random Forest,72.31575009352788
+manquant,0.2,15,Extra Tree,77.47848858959969
+manquant,0.2,15,Classical Stacking,66.96595585484475
+manquant,0.2,15,Decision Tree,69.41638608305276
+manquant,0.2,16,ANN comité,73.36326225215115
+manquant,0.2,16,XGBoost,70.10849233071455
+manquant,0.2,16,Random Forest,72.8395061728395
+manquant,0.2,16,Extra Tree,77.51589973812196
+manquant,0.2,16,Classical Stacking,71.53011597456043
+manquant,0.2,16,Decision Tree,69.07968574635241
+manquant,0.2,17,ANN comité,69.6969696969697
+manquant,0.2,17,XGBoost,69.84661429105874
+manquant,0.2,17,Random Forest,71.71717171717172
+manquant,0.2,17,Extra Tree,76.13168724279835
+manquant,0.2,17,Classical Stacking,72.12869435091658
+manquant,0.2,17,Decision Tree,69.6408529741863
+manquant,0.2,18,ANN comité,71.38047138047139
+manquant,0.2,18,XGBoost,70.18331462775907
+manquant,0.2,18,Random Forest,73.06397306397307
+manquant,0.2,18,Extra Tree,77.70295548073327
+manquant,0.2,18,Classical Stacking,68.98615787504676
+manquant,0.2,18,Decision Tree,67.54582865693976
+manquant,0.2,19,ANN comité,77.62813318368875
+manquant,0.2,19,XGBoost,71.0811821922933
+manquant,0.2,19,Random Forest,74.22371866816312
+manquant,0.2,19,Extra Tree,76.99214365881033
+manquant,0.2,19,Classical Stacking,71.56752712308267
+manquant,0.2,19,Decision Tree,69.30415263748597
+manquant,0.4,0,ANN comité,63.37448559670782
+manquant,0.4,0,XGBoost,70.2581369248036
+manquant,0.4,0,Random Forest,76.50579872802096
+manquant,0.4,0,Extra Tree,72.09128320239432
+manquant,0.4,0,Classical Stacking,74.2237186681631
+manquant,0.4,0,Decision Tree,62.43920688365132
+manquant,0.4,1,ANN comité,70.6322484100262
+manquant,0.4,1,XGBoost,71.56752712308267
+manquant,0.4,1,Random Forest,70.14590347923682
+manquant,0.4,1,Extra Tree,81.10736999625888
+manquant,0.4,1,Classical Stacking,71.60493827160495
+manquant,0.4,1,Decision Tree,66.18032173587729
+manquant,0.4,2,ANN comité,67.90123456790124
+manquant,0.4,2,XGBoost,65.91844369622149
+manquant,0.4,2,Random Forest,74.41077441077442
+manquant,0.4,2,Extra Tree,75.90722035166479
+manquant,0.4,2,Classical Stacking,64.83352038907594
+manquant,0.4,2,Decision Tree,55.331088664422
+manquant,0.4,3,ANN comité,65.09539842873177
+manquant,0.4,3,XGBoost,64.40329218106996
+manquant,0.4,3,Random Forest,70.22072577628134
+manquant,0.4,3,Extra Tree,75.86980920314254
+manquant,0.4,3,Classical Stacking,64.45940890385336
+manquant,0.4,3,Decision Tree,61.859334081556305
+manquant,0.4,4,ANN comité,63.03778526000748
+manquant,0.4,4,XGBoost,68.83651328095772
+manquant,0.4,4,Random Forest,73.10138421249532
+manquant,0.4,4,Extra Tree,76.05686494575383
+manquant,0.4,4,Classical Stacking,72.12869435091658
+manquant,0.4,4,Decision Tree,65.6752712308268
+manquant,0.4,5,ANN comité,72.46539468761691
+manquant,0.4,5,XGBoost,65.73138795361018
+manquant,0.4,5,Random Forest,72.9517396184063
+manquant,0.4,5,Extra Tree,76.73026561915451
+manquant,0.4,5,Classical Stacking,70.10849233071457
+manquant,0.4,5,Decision Tree,62.4205013093902
+manquant,0.4,6,ANN comité,68.1257014590348
+manquant,0.4,6,XGBoost,67.41488963711187
+manquant,0.4,6,Random Forest,74.44818555929668
+manquant,0.4,6,Extra Tree,78.00224466891133
+manquant,0.4,6,Classical Stacking,69.24803591470258
+manquant,0.4,6,Decision Tree,65.22633744855968
+manquant,0.4,7,ANN comité,64.45940890385336
+manquant,0.4,7,XGBoost,66.51702207257763
+manquant,0.4,7,Random Forest,70.78189300411523
+manquant,0.4,7,Extra Tree,77.17919940142163
+manquant,0.4,7,Classical Stacking,70.96894874672653
+manquant,0.4,7,Decision Tree,63.65506921062476
+manquant,0.4,8,ANN comité,60.71829405162739
+manquant,0.4,8,XGBoost,69.24803591470258
+manquant,0.4,8,Random Forest,74.5978301533857
+manquant,0.4,8,Extra Tree,74.74747474747475
+manquant,0.4,8,Classical Stacking,73.10138421249532
+manquant,0.4,8,Decision Tree,62.102506546951
+manquant,0.4,9,ANN comité,59.7830153385709
+manquant,0.4,9,XGBoost,69.3228582117471
+manquant,0.4,9,Random Forest,74.41077441077442
+manquant,0.4,9,Extra Tree,76.54320987654322
+manquant,0.4,9,Classical Stacking,66.44219977553311
+manquant,0.4,9,Decision Tree,65.8062102506547
+manquant,0.4,10,ANN comité,65.993265993266
+manquant,0.4,10,XGBoost,65.7500935278713
+manquant,0.4,10,Random Forest,72.27833894500561
+manquant,0.4,10,Extra Tree,75.86980920314254
+manquant,0.4,10,Classical Stacking,67.52712308267864
+manquant,0.4,10,Decision Tree,61.46651702207257
+manquant,0.4,11,ANN comité,77.02955480733257
+manquant,0.4,11,XGBoost,70.40778151889263
+manquant,0.4,11,Random Forest,75.5331088664422
+manquant,0.4,11,Extra Tree,80.24691358024691
+manquant,0.4,11,Classical Stacking,77.2914328469884
+manquant,0.4,11,Decision Tree,67.47100635989524
+manquant,0.4,12,ANN comité,66.06808829031051
+manquant,0.4,12,XGBoost,67.003367003367
+manquant,0.4,12,Random Forest,71.11859334081558
+manquant,0.4,12,Extra Tree,75.7201646090535
+manquant,0.4,12,Classical Stacking,70.03367003367003
+manquant,0.4,12,Decision Tree,62.66367377478489
+manquant,0.4,13,ANN comité,68.38757949869061
+manquant,0.4,13,XGBoost,70.10849233071455
+manquant,0.4,13,Random Forest,74.59783015338571
+manquant,0.4,13,Extra Tree,75.00935278713057
+manquant,0.4,13,Classical Stacking,71.67976056864947
+manquant,0.4,13,Decision Tree,62.757201646090536
+manquant,0.4,14,ANN comité,64.75869809203144
+manquant,0.4,14,XGBoost,65.4320987654321
+manquant,0.4,14,Random Forest,69.17321361765806
+manquant,0.4,14,Extra Tree,76.65544332210999
+manquant,0.4,14,Classical Stacking,67.60194537972316
+manquant,0.4,14,Decision Tree,60.793116348671894
+manquant,0.4,15,ANN comité,63.63636363636363
+manquant,0.4,15,XGBoost,67.22783389450056
+manquant,0.4,15,Random Forest,72.46539468761691
+manquant,0.4,15,Extra Tree,75.43958099513655
+manquant,0.4,15,Classical Stacking,67.60194537972316
+manquant,0.4,15,Decision Tree,66.57313879536102
+manquant,0.4,16,ANN comité,67.52712308267864
+manquant,0.4,16,XGBoost,62.73849607182941
+manquant,0.4,16,Random Forest,68.76169098391321
+manquant,0.4,16,Extra Tree,72.12869435091658
+manquant,0.4,16,Classical Stacking,68.46240179573513
+manquant,0.4,16,Decision Tree,60.75570520014965
+manquant,0.4,17,ANN comité,64.57164234942012
+manquant,0.4,17,XGBoost,68.23793490460157
+manquant,0.4,17,Random Forest,70.55742611298167
+manquant,0.4,17,Extra Tree,77.51589973812196
+manquant,0.4,17,Classical Stacking,67.5645342312009
+manquant,0.4,17,Decision Tree,66.19902731013842
+manquant,0.4,18,ANN comité,68.53722409277965
+manquant,0.4,18,XGBoost,67.3774784885896
+manquant,0.4,18,Random Forest,74.07407407407408
+manquant,0.4,18,Extra Tree,76.58062102506548
+manquant,0.4,18,Classical Stacking,69.43509165731389
+manquant,0.4,18,Decision Tree,64.34717545828657
+manquant,0.4,19,ANN comité,82.41676019453797
+manquant,0.4,19,XGBoost,75.34605312383091
+manquant,0.4,19,Random Forest,79.01234567901236
+manquant,0.4,19,Extra Tree,82.11747100635989
+manquant,0.4,19,Classical Stacking,78.00224466891135
+manquant,0.4,19,Decision Tree,68.3127572016461

@@ -1,0 +1,23 @@
+modèle,type,cv_interne,acc_test,f1_test,auc_test,auprc_test,acc_cv,acc_cv_std,f1_cv,auc_cv,auc_cv_std,auprc_cv
+Classical Bagging,Ensemble/autre,69.9,65.8,33.9,72.3,43.6,69.2,2.7,35.8,71.0,3.5,45.3
+Decision Tree,Ensemble/autre,69.1,70.2,22.7,69.9,41.3,69.4,1.8,22.8,69.2,2.7,41.5
+Dagging,Ensemble/autre,71.7,71.1,45.9,75.9,49.4,70.8,1.9,33.6,71.4,3.8,46.7
+Random Forest,Ensemble/autre,70.2,66.7,34.5,71.2,40.6,70.6,3.0,35.6,72.7,3.4,47.8
+Extra Tree,Ensemble/autre,71.5,71.1,0.0,78.0,54.3,71.2,0.4,0.0,73.7,4.0,47.9
+Random Subspace,Ensemble/autre,69.5,63.2,27.6,69.3,40.4,69.8,3.5,31.9,71.1,4.7,46.5
+Classical Boosting,Ensemble/autre,71.9,71.9,36.0,75.4,49.6,69.9,2.7,27.5,72.7,3.3,48.3
+AdaBoost,Ensemble/autre,71.9,75.4,48.1,73.2,48.9,70.5,2.1,37.1,72.6,4.8,48.2
+Cat Boost,Ensemble/autre,70.8,69.3,28.6,77.1,50.6,70.1,2.7,22.2,73.5,2.8,47.8
+XGBoost,Ensemble/autre,72.4,68.4,40.0,69.0,40.3,69.2,3.7,36.2,71.3,4.1,44.3
+Light GBM,Ensemble/autre,69.9,67.5,41.3,73.8,46.3,68.2,3.2,38.1,70.3,4.1,45.4
+Logit Boost,Ensemble/autre,68.6,69.3,49.3,71.9,47.0,69.1,3.5,40.1,72.4,3.8,49.5
+Classical Stacking,Ensemble/autre,71.1,71.1,0.0,69.6,39.7,71.2,0.5,0.6,71.3,3.4,46.3
+Two-Level Stacking,Ensemble/autre,69.7,66.7,9.5,69.2,40.7,70.5,1.2,8.3,73.1,3.2,47.1
+Multi-Level Stacking,Ensemble/autre,70.2,71.9,11.1,73.3,46.3,71.4,0.7,3.2,72.7,4.2,48.7
+ANN basique,ANN,69.7,69.3,40.7,71.0,46.3,69.0,2.0,41.7,69.3,2.9,44.9
+ANN réglée,ANN,71.7,71.1,40.0,75.1,54.1,70.4,3.1,29.2,74.2,4.2,50.0
+ANN comité,ANN,71.9,71.9,46.7,73.5,47.1,71.3,3.6,41.6,72.0,5.3,48.9
+ANN config 1 (base learner),ANN,71.9,70.2,10.5,72.7,44.5,71.1,2.2,19.2,72.0,3.0,46.8
+ANN config 2 (meta learner),ANN,71.0,67.5,14.0,72.5,42.5,70.0,2.4,19.5,71.7,3.2,46.5
+ANN config 3 (base + meta),ANN,69.9,69.3,18.6,73.6,46.3,71.5,2.4,17.6,72.4,3.4,48.5
+ANN Optuna,ANN,71.5,71.9,36.0,77.4,59.0,70.9,2.9,27.1,74.1,4.0,49.2
