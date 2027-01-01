@@ -1,4 +1,4 @@
-# Heart datasets (D1–D4) — Ensemble Learning & Intelligent Classification (Group 4)
+# Heart datasets (D1–D4) — Ensemble Learning & Intelligent Classification 
 
 Part of the group project reproducing and extending:
 Mahajan, P., Uddin, S., Hajati, F., Moni, M. A., & Gide, E. (2024). *A comparative evaluation of machine
