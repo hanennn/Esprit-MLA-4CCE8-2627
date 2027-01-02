@@ -54,26 +54,6 @@ The reference paper compares fifteen bagging, boosting and stacking variants on 
 - SHAP and permutation importance point to clinically plausible variables, and also reveal leakage.
 - An RL agent that selects algorithms used 5 to 10% of the cost of a full grid search, but it did not significantly beat random search given the same budget.
 
-## Repository structure
-
-> Adapt this section to the real folders of the repository.
-
-```
-.
-├── README.md
-├── requirements.txt
-├── report/                  scientific report (PDF)
-├── presentation/            final presentation
-├── data/                    datasets, one folder per member
-├── notebooks/
-│   ├── heart/               Fatma Klibi
-│   ├── liver/               Asma Trabelsi
-│   ├── diabetes_B/          Hanen Ben Naceur
-│   ├── diabetes_A/          Yosra Jendoubi
-│   ├── kidney/              Maissa Youssfi
-│   └── skin/                Mohammed Yassine Aouadi
-└── figures/
-```
 
 ## Reproducing the results
 
