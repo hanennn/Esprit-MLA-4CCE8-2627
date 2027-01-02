@@ -64,7 +64,7 @@ The reference paper compares fifteen bagging, boosting and stacking variants on 
 
 ## Data sources
 
-The sixteen datasets come from Kaggle and the UCI Machine Learning Repository. See Table 1 of the report for the name of each dataset.
+The sixteen datasets come from Kaggle and the UCI Machine Learning Repository. 
 
 ## Reference
 
